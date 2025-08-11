@@ -2,6 +2,7 @@ import { useState } from 'react';
 import './App.css';
 import Tab from './Tab';
 import Desc from './Desc';
+import Hello from './Hello';
 
 function App() {
   const [tabsData, setTabsData] = useState([
@@ -26,7 +27,11 @@ console.log(setTabsData)
           <Tab tab={tab} key={tab.title} index={index} currentTab={currentTab-1} onTabSelected={onTabSelected}/>
         ))}
       </div>
-      <Desc tabDes={description}/>
+      <Desc>
+      <div> {description}</div>
+      <p>Hello world </p>
+      <Hello />
+  </Desc>
     </div>
   );
 }

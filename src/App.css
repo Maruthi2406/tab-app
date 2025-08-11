@@ -21,13 +21,13 @@ body {
 .tab-headings > div {
   flex: 1;
   text-align: center;
-  background-color: #bbb;
   border: 1px solid #aaa;
   cursor: pointer;
 }
 
-div.heading.active {
-  background-color:pink;
+div .headings .active {
+  background-color:darkgreen;
+  text-align: end;
 }
 
 .description {
