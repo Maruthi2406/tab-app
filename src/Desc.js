@@ -1,3 +1,3 @@
-export default function Desc() {
-  return <div className="description">Hello world</div>;
+export default function Desc({tabDes}) {
+  return <div className="description">{tabDes}</div>;
 }

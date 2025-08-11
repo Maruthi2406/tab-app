@@ -26,6 +26,10 @@ body {
   cursor: pointer;
 }
 
+div.heading.active {
+  background-color:pink;
+}
+
 .description {
   padding: 2rem;
   font-size: 16px;

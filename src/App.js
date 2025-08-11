@@ -9,15 +9,24 @@ function App() {
     { title: 'tab 2', description: 'tab2 description' },
     { title: 'tab 3', description: 'tab3 description' }
   ]);
+
+  const[currentTab, setcurrentTab]=useState(3)
+  const description=tabsData[currentTab-1].description
+  
+function onTabSelected(index) {
+setcurrentTab(index+1);
+  }
+
 console.log(setTabsData)
+
   return (
     <div className="tabs">
       <div className="tab-headings">
-        {tabsData.map((tab) => (
-          <Tab tab={tab} />
+        {tabsData.map((tab, index) => (
+          <Tab tab={tab} key={tab.title} index={index} currentTab={currentTab-1} onTabSelected={onTabSelected}/>
         ))}
       </div>
-      <Desc />
+      <Desc tabDes={description}/>
     </div>
   );
 }
